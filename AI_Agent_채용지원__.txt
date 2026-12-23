@@ -1,0 +1,14 @@
+1. 서비스명, 2. 프로젝트 간략 설명, 3. 주요기능
+4. 적용기술
+- Backend: Python, Flask, REST API
+- AI: Tool Use(Agent Loop), Structured Outputs(Pydantic), Claude API (claude-haiku-5-5)
+- 데이터 처리: PyMuPDF(PDF변환), BeautifulSoup·pandas,Selenium(크롤링)
+- 메일발송: smtplib
+- RDBMS : Oracle 23c EE.
+- Frontend: Flask, BootstrpTemplate, HTML/CSS/JS(jQuery·Ajax)
+
+C:\IT\python_workspace\prj_agent_git 를 분석해 1,2,3 항목 문장 줘
+4. 적용기술은 현재 내용을 토데로 추가나 수정해서 줘
+
+
+pri_agent_git안의 templates 안에 디자인 바꾸어줘
